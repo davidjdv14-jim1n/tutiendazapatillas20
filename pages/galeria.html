@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Galeria de zapatillas de TuTiendaZapatillas20 con filtro por marca y vista ampliada." />
+  <meta name="author" content="David Damazo" />
+  <title>TuTiendaZapatillas20 | Galeria</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/estilos.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER + NAVEGACION ================= -->
+  <header class="fixed-top">
+
+    <div class="tz-topbar text-center py-1 d-none d-md-block">
+      <i class="bi bi-truck me-1"></i> Envio gratis desde S/150
+      <span class="mx-2">|</span>
+      <i class="bi bi-patch-check-fill me-1"></i> Productos 100% originales
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark tz-navbar py-3">
+      <div class="container">
+
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="../index.html">
+          <span class="tz-logo">TZ</span> TuTiendaZapatillas20
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral" aria-controls="menuLateral" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="menuLateral">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title h6 mb-0"><span class="tz-logo">TZ</span> TuTiendaZapatillas20</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+              <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+              <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="galeria.html">Galeria</a></li>
+              <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+              <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                <a href="productos.html" class="btn btn-naranja rounded-pill px-4">
+                  Comprar <i class="bi bi-bag-fill ms-1"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= BANNER DE LA PAGINA ================= -->
+    <section class="tz-banner text-center">
+      <div class="container">
+        <h1 class="fw-bold mb-2">Galeria</h1>
+        <p class="mb-0 text-white-50">Nuestros modelos en detalle</p>
+      </div>
+    </section>
+
+    <!-- ================= BREADCRUMB ================= -->
+    <nav aria-label="Ruta de navegacion" class="container mt-3">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="../index.html" class="text-naranja text-decoration-none">Inicio</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Galeria</li>
+      </ol>
+    </nav>
+
+    <!-- ================= GALERIA CON FILTRO ================= -->
+    <section id="galeria" class="py-5">
+      <div class="container">
+
+        <div class="text-center mb-4" data-aos="fade-up">
+          <h2 class="fw-bold">Explora por marca</h2>
+          <p class="text-secondary">Haz clic en una imagen para verla en grande</p>
+        </div>
+
+        <!-- Botones de filtro -->
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+          <button class="btn btn-naranja btn-sm rounded-pill px-4 tz-filtro active" data-filtro="todos">Todos</button>
+          <button class="btn btn-outline-naranja btn-sm rounded-pill px-4 tz-filtro" data-filtro="nike">Nike</button>
+          <button class="btn btn-outline-naranja btn-sm rounded-pill px-4 tz-filtro" data-filtro="adidas">Adidas</button>
+          <button class="btn btn-outline-naranja btn-sm rounded-pill px-4 tz-filtro" data-filtro="converse">Converse</button>
+          <button class="btn btn-outline-naranja btn-sm rounded-pill px-4 tz-filtro" data-filtro="puma">Puma</button>
+        </div>
+
+        <!-- Spinner mientras carga la galeria -->
+        <div id="spinnerGaleria" class="text-center py-5">
+          <div class="spinner-border text-naranja" style="width: 3rem; height: 3rem;" role="status">
+            <span class="visually-hidden">Cargando...</span>
+          </div>
+          <p class="text-secondary small mt-3 mb-0">Cargando galeria...</p>
+        </div>
+
+        <!-- Contenido de la galeria (se muestra cuando termina el spinner) -->
+        <div id="contenidoGaleria" class="row g-4 d-none">
+
+          <div class="col-sm-6 col-lg-4 tz-galeria-col" data-marca="nike">
+            <figure class="tz-galeria-item mb-0" data-titulo="Nike Air Max 270">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=70" alt="Nike Air Max 270 roja" />
+              <figcaption class="tz-galeria-capa">
+                <i class="bi bi-zoom-in fs-3 mb-2"></i>
+                <span class="fw-semibold">Nike Air Max 270</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 tz-galeria-col" data-marca="adidas">
+            <figure class="tz-galeria-item mb-0" data-titulo="Adidas Ultraboost 22">
+              <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=700&q=70" alt="Adidas Ultraboost negra" />
+              <figcaption class="tz-galeria-capa">
+                <i class="bi bi-zoom-in fs-3 mb-2"></i>
+                <span class="fw-semibold">Adidas Ultraboost 22</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 tz-galeria-col" data-marca="converse">
+            <figure class="tz-galeria-item mb-0" data-titulo="Converse Chuck Taylor">
+              <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=700&q=70" alt="Converse Chuck Taylor" />
+              <figcaption class="tz-galeria-capa">
+                <i class="bi bi-zoom-in fs-3 mb-2"></i>
+                <span class="fw-semibold">Converse Chuck Taylor</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 tz-galeria-col" data-marca="puma">
+            <figure class="tz-galeria-item mb-0" data-titulo="Puma RS-X">
+              <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=700&q=70" alt="Puma RS-X deportiva" />
+              <figcaption class="tz-galeria-capa">
+                <i class="bi bi-zoom-in fs-3 mb-2"></i>
+                <span class="fw-semibold">Puma RS-X</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 tz-galeria-col" data-marca="nike">
+            <figure class="tz-galeria-item mb-0" data-titulo="Nike Jordan Low">
+              <img src="https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=700&q=70" alt="Nike Jordan blanca" />
+              <figcaption class="tz-galeria-capa">
+                <i class="bi bi-zoom-in fs-3 mb-2"></i>
+                <span class="fw-semibold">Nike Jordan Low</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 tz-galeria-col" data-marca="adidas">
+            <figure class="tz-galeria-item mb-0" data-titulo="Adidas Superstar">
+              <img src="https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=700&q=70" alt="Coleccion de zapatillas Adidas" />
+              <figcaption class="tz-galeria-capa">
+                <i class="bi bi-zoom-in fs-3 mb-2"></i>
+                <span class="fw-semibold">Adidas Superstar</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 tz-galeria-col" data-marca="puma">
+            <figure class="tz-galeria-item mb-0" data-titulo="Puma Suede Classic">
+              <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=700&q=70" alt="Puma Suede clasica" />
+              <figcaption class="tz-galeria-capa">
+                <i class="bi bi-zoom-in fs-3 mb-2"></i>
+                <span class="fw-semibold">Puma Suede Classic</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 tz-galeria-col" data-marca="converse">
+            <figure class="tz-galeria-item mb-0" data-titulo="Converse One Star">
+              <img src="https://images.unsplash.com/photo-1465453869711-7e174808ace9?auto=format&fit=crop&w=700&q=70" alt="Converse One Star" />
+              <figcaption class="tz-galeria-capa">
+                <i class="bi bi-zoom-in fs-3 mb-2"></i>
+                <span class="fw-semibold">Converse One Star</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 tz-galeria-col" data-marca="nike">
+            <figure class="tz-galeria-item mb-0" data-titulo="Nike Revolution">
+              <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=700&q=70" alt="Nike Revolution para correr" />
+              <figcaption class="tz-galeria-capa">
+                <i class="bi bi-zoom-in fs-3 mb-2"></i>
+                <span class="fw-semibold">Nike Revolution</span>
+              </figcaption>
+            </figure>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="productos.html" class="btn btn-naranja rounded-pill px-5">
+            Ver precios y stock <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= MODAL LIGHTBOX ================= -->
+  <div class="modal fade" id="modalLightbox" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4 overflow-hidden bg-oscuro">
+
+        <div class="modal-header border-0">
+          <h5 class="modal-title h6 text-white mb-0" id="lightboxTitulo">Modelo</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+
+        <div class="modal-body p-0">
+          <img id="lightboxImg" src="" alt="Vista ampliada de la zapatilla" class="img-fluid w-100" />
+        </div>
+
+        <div class="modal-footer border-0">
+          <a href="contacto.html" class="btn btn-naranja btn-sm rounded-pill px-4">Consultar este modelo</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="tz-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 text-white fw-bold mb-3">
+            <span class="tz-logo">TZ</span> TuTiendaZapatillas20
+          </div>
+          <p class="small">Zapatillas originales de las mejores marcas del mundo, al mejor precio y con envio a todo Lima.</p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#" class="tz-red-social" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="tz-red-social" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="tz-red-social" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="#" class="tz-red-social" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="text-white h6 fw-bold mb-3">Navegacion</h4>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="../index.html">Inicio</a></li>
+            <li class="mb-2"><a href="nosotros.html">Nosotros</a></li>
+            <li class="mb-2"><a href="productos.html">Productos</a></li>
+            <li class="mb-2"><a href="galeria.html">Galeria</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h4 class="text-white h6 fw-bold mb-3">Marcas</h4>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="productos.html">Nike</a></li>
+            <li class="mb-2"><a href="productos.html">Adidas</a></li>
+            <li class="mb-2"><a href="productos.html">Converse</a></li>
+            <li class="mb-2"><a href="productos.html">Puma</a></li>
+            <li><a href="productos.html">New Balance</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="text-white h6 fw-bold mb-3">Contacto</h4>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><i class="bi bi-envelope-fill me-2"></i>contacto@tutiendazapatillas20.pe</li>
+            <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>+51 999 999 999</li>
+            <li><i class="bi bi-geo-alt-fill me-2"></i>Av. Larco 123, Miraflores, Lima</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="border-secondary my-4" />
+
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small text-center">
+        <p class="mb-0">&copy; 2026 TuTiendaZapatillas20. Todos los derechos reservados.</p>
+        <p class="mb-0">David Damazo | Tarea Final | ISIL 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="btnSubir" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

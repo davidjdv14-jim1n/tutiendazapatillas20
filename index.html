@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TuTiendaZapatillas20 - Venta de zapatillas originales de las mejores marcas, con envio a todo Lima." />
+  <meta name="author" content="David Damazo" />
+  <title>TuTiendaZapatillas20 | Inicio</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+  <!-- AOS (animaciones al scroll) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER + NAVEGACION ================= -->
+  <header class="fixed-top">
+
+    <!-- Barra de anuncio -->
+    <div class="tz-topbar text-center py-1 d-none d-md-block">
+      <i class="bi bi-truck me-1"></i> Envio gratis desde S/150
+      <span class="mx-2">|</span>
+      <i class="bi bi-patch-check-fill me-1"></i> Productos 100% originales
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark tz-navbar py-3">
+      <div class="container">
+
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+          <span class="tz-logo">TZ</span> TuTiendaZapatillas20
+        </a>
+
+        <!-- Boton que abre el menu lateral en celular -->
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral" aria-controls="menuLateral" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Offcanvas: menu lateral responsive -->
+        <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="menuLateral">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title h6 mb-0"><span class="tz-logo">TZ</span> TuTiendaZapatillas20</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="pages/nosotros.html">Nosotros</a></li>
+              <li class="nav-item"><a class="nav-link" href="pages/productos.html">Productos</a></li>
+              <li class="nav-item"><a class="nav-link" href="pages/galeria.html">Galeria</a></li>
+              <li class="nav-item"><a class="nav-link" href="pages/contacto.html">Contacto</a></li>
+              <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                <a href="pages/productos.html" class="btn btn-naranja rounded-pill px-4">
+                  Comprar <i class="bi bi-bag-fill ms-1"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= CAROUSEL PRINCIPAL ================= -->
+    <section id="carruselInicio" class="carousel slide carousel-fade tz-hero" data-bs-ride="carousel">
+
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+
+      <div class="carousel-inner h-100">
+
+        <div class="carousel-item active h-100" style="background-image:url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1600&q=70');">
+          <div class="tz-hero-overlay"></div>
+          <div class="container h-100 d-flex align-items-center position-relative">
+            <div class="text-white col-lg-7">
+              <span class="badge bg-naranja mb-3 px-3 py-2">Coleccion 2026</span>
+              <h1 class="display-4 fw-bold mb-3">Las mejores zapatillas <span class="text-naranja">al mejor precio</span></h1>
+              <p class="lead mb-4">Nike, Adidas, Converse, Puma y New Balance. Originales, oficiales y con entrega en todo Lima.</p>
+              <a href="pages/productos.html" class="btn btn-naranja btn-lg rounded-pill px-4 me-2">Ver productos</a>
+              <a href="#seccionVideo" class="btn btn-outline-light btn-lg rounded-pill px-4">Ver video</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item h-100" style="background-image:url('https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=1600&q=70');">
+          <div class="tz-hero-overlay"></div>
+          <div class="container h-100 d-flex align-items-center position-relative">
+            <div class="text-white col-lg-7">
+              <span class="badge bg-naranja mb-3 px-3 py-2">Nuevo ingreso</span>
+              <h1 class="display-4 fw-bold mb-3">Modelos de <span class="text-naranja">temporada</span></h1>
+              <p class="lead mb-4">Los ultimos lanzamientos apenas salen al mercado, con stock disponible.</p>
+              <a href="pages/galeria.html" class="btn btn-naranja btn-lg rounded-pill px-4">Ver galeria</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item h-100" style="background-image:url('https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=1600&q=70');">
+          <div class="tz-hero-overlay"></div>
+          <div class="container h-100 d-flex align-items-center position-relative">
+            <div class="text-white col-lg-7">
+              <span class="badge bg-naranja mb-3 px-3 py-2">Garantia</span>
+              <h1 class="display-4 fw-bold mb-3">Compra con <span class="text-naranja">confianza</span></h1>
+              <p class="lead mb-4">Cambios dentro de 7 dias y garantia oficial de la marca en cada par.</p>
+              <a href="pages/contacto.html" class="btn btn-naranja btn-lg rounded-pill px-4">Contactanos</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carruselInicio" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carruselInicio" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </section>
+
+    <!-- ================= AVISO / ALERT ================= -->
+    <section class="container mt-4">
+      <div class="alert alert-warning alert-dismissible fade show d-flex align-items-center shadow-sm rounded-3" role="alert">
+        <i class="bi bi-megaphone-fill fs-4 me-3"></i>
+        <div>
+          <strong>Campana de julio:</strong> 20% de descuento en modelos seleccionados usando el codigo
+          <span class="badge text-bg-dark">TZ20</span>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+      </div>
+    </section>
+
+    <!-- ================= BENEFICIOS ================= -->
+    <section id="beneficios" class="py-5">
+      <div class="container">
+
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="badge bg-naranja px-3 py-2 mb-2">Por que elegirnos</span>
+          <h2 class="fw-bold">Compra facil y segura</h2>
+          <p class="text-secondary">Tres razones por las que nuestros clientes vuelven</p>
+        </div>
+
+        <div class="row g-4">
+
+          <article class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+            <div class="card tz-card h-100 text-center p-4">
+              <div class="tz-icono mx-auto mb-3"><i class="bi bi-patch-check-fill"></i></div>
+              <h3 class="h5 fw-bold">Productos originales</h3>
+              <p class="text-secondary small mb-0">Trabajamos solo con distribuidores autorizados de cada marca.</p>
+            </div>
+          </article>
+
+          <article class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="card tz-card h-100 text-center p-4">
+              <div class="tz-icono mx-auto mb-3"><i class="bi bi-truck"></i></div>
+              <h3 class="h5 fw-bold">Envio rapido</h3>
+              <p class="text-secondary small mb-0">Entrega en 24 a 48 horas dentro de Lima Metropolitana.</p>
+            </div>
+          </article>
+
+          <article class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="card tz-card h-100 text-center p-4">
+              <div class="tz-icono mx-auto mb-3"><i class="bi bi-arrow-repeat"></i></div>
+              <h3 class="h5 fw-bold">Cambios sin problema</h3>
+              <p class="text-secondary small mb-0">Si la talla no te queda, la cambiamos dentro de los 7 dias.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MARCAS DESTACADAS ================= -->
+    <section id="marcas" class="py-5 bg-gris">
+      <div class="container">
+
+        <div class="text-center mb-5" data-aos="fade-up">
+          <h2 class="fw-bold">Nuestras marcas</h2>
+          <p class="text-secondary">Las marcas que mas nos piden en la tienda</p>
+        </div>
+
+        <div class="row g-4">
+
+          <article class="col-sm-6 col-lg-3" data-aos="zoom-in">
+            <div class="card tz-card h-100 border-0">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=70" class="card-img-top" alt="Zapatilla Nike roja" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h3 class="h5 fw-bold mb-0">Nike</h3>
+                  <span class="badge text-bg-success">En stock</span>
+                </div>
+                <p class="text-secondary small">Air Max, Jordan y Revolution. Los clasicos que nunca pasan de moda.</p>
+                <a href="pages/productos.html" class="btn btn-outline-naranja btn-sm rounded-pill w-100">Ver modelos</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-sm-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+            <div class="card tz-card h-100 border-0">
+              <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=600&q=70" class="card-img-top" alt="Zapatilla Adidas negra" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h3 class="h5 fw-bold mb-0">Adidas</h3>
+                  <span class="badge text-bg-success">En stock</span>
+                </div>
+                <p class="text-secondary small">Ultraboost, Stan Smith y Superstar. Comodidad en cada paso.</p>
+                <a href="pages/productos.html" class="btn btn-outline-naranja btn-sm rounded-pill w-100">Ver modelos</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-sm-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+            <div class="card tz-card h-100 border-0">
+              <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=600&q=70" class="card-img-top" alt="Zapatilla Converse clasica" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h3 class="h5 fw-bold mb-0">Converse</h3>
+                  <span class="badge text-bg-warning">Ultimas unidades</span>
+                </div>
+                <p class="text-secondary small">Chuck Taylor All Star en todos los colores. Un clasico urbano.</p>
+                <a href="pages/productos.html" class="btn btn-outline-naranja btn-sm rounded-pill w-100">Ver modelos</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-sm-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+            <div class="card tz-card h-100 border-0">
+              <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=600&q=70" class="card-img-top" alt="Zapatilla Puma deportiva" />
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <h3 class="h5 fw-bold mb-0">Puma</h3>
+                  <span class="badge text-bg-success">En stock</span>
+                </div>
+                <p class="text-secondary small">RS-X, Suede y Cali. Diseno moderno con rendimiento deportivo.</p>
+                <a href="pages/productos.html" class="btn btn-outline-naranja btn-sm rounded-pill w-100">Ver modelos</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIDEO ================= -->
+    <section id="seccionVideo" class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <div class="col-lg-5" data-aos="fade-right">
+            <h2 class="fw-bold mb-3">Conoce nuestros <span class="text-naranja">productos</span></h2>
+            <p class="text-secondary">Mira de cerca la calidad, los materiales y el acabado de los modelos que tenemos disponibles en tienda.</p>
+            <ul class="list-unstyled">
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-naranja me-2"></i>Materiales originales</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-naranja me-2"></i>Empaque y etiquetas de fabrica</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-naranja me-2"></i>Garantia oficial de la marca</li>
+            </ul>
+            <a href="pages/productos.html" class="btn btn-naranja rounded-pill px-4 mt-2">Ver catalogo</a>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-left">
+            <!-- Video incrustado de YouTube -->
+            <div class="ratio ratio-16x9 rounded-4 shadow overflow-hidden">
+              <iframe src="https://www.youtube.com/embed/-PgaRrbdI8k?rel=0" title="Video de zapatillas TuTiendaZapatillas20" allowfullscreen></iframe>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTADORES ================= -->
+    <section class="tz-stats py-5">
+      <div class="container">
+        <div class="row text-center g-4">
+
+          <div class="col-6 col-lg-3">
+            <div class="contador" data-meta="1200">0</div>
+            <p class="text-white-50 mb-0 small">Clientes atendidos</p>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <div class="contador" data-meta="350">0</div>
+            <p class="text-white-50 mb-0 small">Modelos disponibles</p>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <div class="contador" data-meta="15">0</div>
+            <p class="text-white-50 mb-0 small">Marcas oficiales</p>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <div class="contador" data-meta="98">0</div>
+            <p class="text-white-50 mb-0 small">% de clientes satisfechos</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LLAMADA A LA ACCION ================= -->
+    <section class="py-5 bg-gris">
+      <div class="container text-center" data-aos="fade-up">
+        <h2 class="fw-bold mb-3">Listo para estrenar?</h2>
+        <p class="text-secondary mb-4">Escribenos y te ayudamos a encontrar el modelo y la talla que buscas.</p>
+        <a href="pages/contacto.html" class="btn btn-naranja btn-lg rounded-pill px-5">
+          Escribenos <i class="bi bi-chat-dots-fill ms-1"></i>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="tz-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 text-white fw-bold mb-3">
+            <span class="tz-logo">TZ</span> TuTiendaZapatillas20
+          </div>
+          <p class="small">Zapatillas originales de las mejores marcas del mundo, al mejor precio y con envio a todo Lima.</p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#" class="tz-red-social" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="tz-red-social" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="tz-red-social" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="#" class="tz-red-social" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="text-white h6 fw-bold mb-3">Navegacion</h4>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="index.html">Inicio</a></li>
+            <li class="mb-2"><a href="pages/nosotros.html">Nosotros</a></li>
+            <li class="mb-2"><a href="pages/productos.html">Productos</a></li>
+            <li class="mb-2"><a href="pages/galeria.html">Galeria</a></li>
+            <li><a href="pages/contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h4 class="text-white h6 fw-bold mb-3">Marcas</h4>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="pages/productos.html">Nike</a></li>
+            <li class="mb-2"><a href="pages/productos.html">Adidas</a></li>
+            <li class="mb-2"><a href="pages/productos.html">Converse</a></li>
+            <li class="mb-2"><a href="pages/productos.html">Puma</a></li>
+            <li><a href="pages/productos.html">New Balance</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="text-white h6 fw-bold mb-3">Contacto</h4>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><i class="bi bi-envelope-fill me-2"></i>contacto@tutiendazapatillas20.pe</li>
+            <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>+51 999 999 999</li>
+            <li><i class="bi bi-geo-alt-fill me-2"></i>Av. Larco 123, Miraflores, Lima</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="border-secondary my-4" />
+
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small text-center">
+        <p class="mb-0">&copy; 2026 TuTiendaZapatillas20. Todos los derechos reservados.</p>
+        <p class="mb-0">David Damazo | Tarea Final | ISIL 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= TOAST DE BIENVENIDA ================= -->
+  <div class="toast-container position-fixed bottom-0 start-0 p-3">
+    <div id="toastBienvenida" class="toast" role="alert">
+      <div class="toast-header">
+        <i class="bi bi-bag-heart-fill text-naranja me-2"></i>
+        <strong class="me-auto">TuTiendaZapatillas20</strong>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+      <div class="toast-body">
+        Bienvenido! Usa el codigo <strong>TZ20</strong> y obten 20% de descuento en tu primera compra.
+      </div>
+    </div>
+  </div>
+
+  <!-- Boton volver arriba -->
+  <button id="btnSubir" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- ================= SCRIPTS ================= -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

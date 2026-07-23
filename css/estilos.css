@@ -1,0 +1,363 @@
+/* =========================================================
+   TuTiendaZapatillas20 - Estilos propios
+   Complementa a Bootstrap 5 (no lo reemplaza)
+   ========================================================= */
+
+/* ---------- VARIABLES CSS ---------- */
+:root {
+  --tz-naranja: #f97316;
+  --tz-naranja-oscuro: #d95f0b;
+  --tz-oscuro: #111111;
+  --tz-oscuro2: #1c1c1c;
+  --tz-gris: #f5f5f5;
+  --tz-borde: #e4e4e4;
+  --tz-radio: 14px;
+  --tz-sombra: 0 6px 20px rgba(0, 0, 0, .08);
+  --tz-sombra-fuerte: 0 12px 32px rgba(0, 0, 0, .16);
+  --tz-transicion: all .3s ease;
+}
+
+/* ---------- BASE ---------- */
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  padding-top: 62px; /* compensa el header fijo (solo navbar en celular) */
+}
+
+/* En pantallas medianas se suma la altura de la barra de anuncio */
+@media (min-width: 768px) {
+  body { padding-top: 86px; }
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Archivo Black', sans-serif;
+  letter-spacing: -.5px;
+}
+
+/* ---------- COLORES DE MARCA ---------- */
+.text-naranja { color: var(--tz-naranja) !important; }
+.bg-naranja   { background-color: var(--tz-naranja) !important; color: #fff; }
+.bg-oscuro    { background-color: var(--tz-oscuro) !important; }
+.bg-gris      { background-color: var(--tz-gris) !important; }
+
+/* ---------- BOTONES ---------- */
+.btn-naranja {
+  background: linear-gradient(135deg, var(--tz-naranja), #fb923c);
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(249, 115, 22, .35);
+  transition: var(--tz-transicion);
+}
+
+.btn-naranja:hover {
+  background: var(--tz-naranja-oscuro);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(249, 115, 22, .45);
+}
+
+.btn-outline-naranja {
+  border: 2px solid var(--tz-naranja);
+  color: var(--tz-naranja);
+  font-weight: 600;
+  transition: var(--tz-transicion);
+}
+
+.btn-outline-naranja:hover {
+  background: var(--tz-naranja);
+  color: #fff;
+}
+
+/* ---------- TOPBAR ---------- */
+.tz-topbar {
+  background: var(--tz-oscuro);
+  color: var(--tz-naranja);
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .3px;
+}
+
+/* ---------- NAVBAR ---------- */
+.tz-navbar {
+  background: rgba(17, 17, 17, .95);
+  transition: var(--tz-transicion);
+}
+
+.tz-navbar.scrolled {
+  background: var(--tz-oscuro);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .35);
+}
+
+.tz-navbar .nav-link {
+  color: #c9c9c9 !important;
+  font-weight: 500;
+  font-size: .95rem;
+  position: relative;
+  transition: var(--tz-transicion);
+}
+
+.tz-navbar .nav-link:hover,
+.tz-navbar .nav-link.active {
+  color: var(--tz-naranja) !important;
+}
+
+/* Subrayado animado del menu */
+.tz-navbar .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 2px;
+  width: 0;
+  height: 2px;
+  background: var(--tz-naranja);
+  transition: var(--tz-transicion);
+  transform: translateX(-50%);
+}
+
+.tz-navbar .nav-link:hover::after {
+  width: 60%;
+}
+
+.tz-logo {
+  background: var(--tz-naranja);
+  color: #fff;
+  padding: 3px 9px;
+  border-radius: 8px;
+  font-size: .85rem;
+  font-weight: 700;
+}
+
+/* ---------- HERO CAROUSEL ---------- */
+.tz-hero,
+.tz-hero .carousel-item {
+  height: 88vh;
+  min-height: 480px;
+}
+
+.tz-hero .carousel-item {
+  background-size: cover;
+  background-position: center;
+}
+
+.tz-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, .82) 20%, rgba(0, 0, 0, .35) 100%);
+}
+
+/* Animacion de entrada del titulo */
+.tz-hero h1 {
+  animation: subirTexto 1s ease;
+}
+
+@keyframes subirTexto {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- TARJETAS ---------- */
+.tz-card {
+  border: 1px solid var(--tz-borde);
+  border-radius: var(--tz-radio);
+  box-shadow: var(--tz-sombra);
+  overflow: hidden;
+  transition: var(--tz-transicion);
+}
+
+.tz-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--tz-sombra-fuerte);
+  border-color: var(--tz-naranja);
+}
+
+.tz-card img {
+  height: 220px;
+  object-fit: cover;
+  transition: var(--tz-transicion);
+}
+
+.tz-card:hover img {
+  transform: scale(1.07);
+}
+
+/* Circulo de icono */
+.tz-icono {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--tz-naranja), #fb923c);
+  color: #fff;
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(249, 115, 22, .3);
+}
+
+/* ---------- CONTADORES ---------- */
+.tz-stats {
+  background: linear-gradient(135deg, var(--tz-oscuro), var(--tz-oscuro2));
+  color: #fff;
+}
+
+.tz-stats .contador {
+  font-family: 'Archivo Black', sans-serif;
+  font-size: 2.4rem;
+  color: var(--tz-naranja);
+}
+
+/* ---------- GALERIA ---------- */
+.tz-galeria-item {
+  position: relative;
+  border-radius: var(--tz-radio);
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: var(--tz-sombra);
+}
+
+.tz-galeria-item img {
+  height: 250px;
+  width: 100%;
+  object-fit: cover;
+  filter: grayscale(35%);
+  transition: var(--tz-transicion);
+}
+
+.tz-galeria-item:hover img {
+  filter: grayscale(0%);
+  transform: scale(1.08);
+}
+
+/* Capa que aparece al pasar el mouse */
+.tz-galeria-capa {
+  position: absolute;
+  inset: 0;
+  background: rgba(17, 17, 17, .65);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: var(--tz-transicion);
+}
+
+.tz-galeria-item:hover .tz-galeria-capa {
+  opacity: 1;
+}
+
+/* ---------- TABLA ---------- */
+.tz-tabla thead {
+  background: var(--tz-oscuro);
+  color: #fff;
+}
+
+.tz-tabla tbody tr {
+  transition: var(--tz-transicion);
+}
+
+/* ---------- TIMELINE (Nosotros) ---------- */
+.tz-timeline {
+  border-left: 3px solid var(--tz-naranja);
+  padding-left: 26px;
+  margin-left: 10px;
+}
+
+.tz-timeline-item {
+  position: relative;
+  padding-bottom: 28px;
+}
+
+.tz-timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -35px;
+  top: 4px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--tz-naranja);
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 2px var(--tz-naranja);
+}
+
+/* ---------- BANNER DE PAGINA INTERNA ---------- */
+.tz-banner {
+  background: linear-gradient(135deg, rgba(17, 17, 17, .88), rgba(17, 17, 17, .6)),
+              url('https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1600&q=70') center/cover;
+  color: #fff;
+  padding: 70px 0;
+}
+
+/* ---------- FOOTER ---------- */
+.tz-footer {
+  background: var(--tz-oscuro);
+  color: #9a9a9a;
+}
+
+.tz-footer a {
+  color: #9a9a9a;
+  text-decoration: none;
+  transition: var(--tz-transicion);
+}
+
+.tz-footer a:hover {
+  color: var(--tz-naranja);
+}
+
+.tz-red-social {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--tz-oscuro2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--tz-transicion);
+}
+
+.tz-red-social:hover {
+  background: var(--tz-naranja);
+  color: #fff !important;
+  transform: translateY(-3px);
+}
+
+/* ---------- BOTON SUBIR ---------- */
+#btnSubir {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 1030;
+  display: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: none;
+  background: var(--tz-naranja);
+  color: #fff;
+  box-shadow: var(--tz-sombra-fuerte);
+  animation: latido 2s infinite;
+}
+
+@keyframes latido {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.1); }
+}
+
+/* ---------- MEDIA QUERIES ---------- */
+@media (max-width: 991px) {
+  .tz-navbar .nav-link::after { display: none; }
+  .tz-navbar .nav-link { padding: 10px 0; }
+}
+
+@media (max-width: 768px) {
+  .tz-hero,
+  .tz-hero .carousel-item { height: 74vh; }
+
+  .tz-hero h1 { font-size: 1.9rem; }
+
+  .tz-stats .contador { font-size: 1.8rem; }
+
+  .tz-banner { padding: 50px 0; }
+}

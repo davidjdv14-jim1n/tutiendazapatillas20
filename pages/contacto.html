@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contacta a TuTiendaZapatillas20: formulario, horarios de atencion y ubicacion de la tienda en Miraflores, Lima." />
+  <meta name="author" content="David Damazo" />
+  <title>TuTiendaZapatillas20 | Contacto</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/estilos.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER + NAVEGACION ================= -->
+  <header class="fixed-top">
+
+    <div class="tz-topbar text-center py-1 d-none d-md-block">
+      <i class="bi bi-truck me-1"></i> Envio gratis desde S/150
+      <span class="mx-2">|</span>
+      <i class="bi bi-patch-check-fill me-1"></i> Productos 100% originales
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark tz-navbar py-3">
+      <div class="container">
+
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="../index.html">
+          <span class="tz-logo">TZ</span> TuTiendaZapatillas20
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral" aria-controls="menuLateral" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="menuLateral">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title h6 mb-0"><span class="tz-logo">TZ</span> TuTiendaZapatillas20</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+              <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+              <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+              <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+              <li class="nav-item"><a class="nav-link" href="galeria.html">Galeria</a></li>
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a></li>
+              <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                <a href="productos.html" class="btn btn-naranja rounded-pill px-4">
+                  Comprar <i class="bi bi-bag-fill ms-1"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= BANNER DE LA PAGINA ================= -->
+    <section class="tz-banner text-center">
+      <div class="container">
+        <h1 class="fw-bold mb-2">Contacto</h1>
+        <p class="mb-0 text-white-50">Escribenos y te respondemos el mismo dia</p>
+      </div>
+    </section>
+
+    <!-- ================= BREADCRUMB ================= -->
+    <nav aria-label="Ruta de navegacion" class="container mt-3">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="../index.html" class="text-naranja text-decoration-none">Inicio</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Contacto</li>
+      </ol>
+    </nav>
+
+    <!-- ================= FORMULARIO + DATOS ================= -->
+    <section id="formulario" class="py-5">
+      <div class="container">
+        <div class="row g-5">
+
+          <!-- Formulario -->
+          <div class="col-lg-7" data-aos="fade-right">
+            <h2 class="fw-bold mb-2">Envianos un mensaje</h2>
+            <p class="text-secondary mb-4">Completa el formulario y te contactamos para ayudarte con tu pedido.</p>
+
+            <div class="card tz-card p-4 p-md-5">
+              <form id="formContacto" class="needs-validation" novalidate>
+                <div class="row g-3">
+
+                  <div class="col-md-6">
+                    <label for="nombre" class="form-label fw-semibold small">Nombre completo *</label>
+                    <input type="text" class="form-control rounded-3" id="nombre" name="nombre"
+                           placeholder="Ej: David Damazo" required minlength="3" />
+                    <div class="invalid-feedback">Escribe tu nombre (minimo 3 letras).</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="correo" class="form-label fw-semibold small">Correo electronico *</label>
+                    <input type="email" class="form-control rounded-3" id="correo" name="correo"
+                           placeholder="correo@ejemplo.com" required />
+                    <div class="invalid-feedback">Ingresa un correo valido.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="telefono" class="form-label fw-semibold small">Telefono *</label>
+                    <input type="tel" class="form-control rounded-3" id="telefono" name="telefono"
+                           placeholder="999999999" required pattern="[0-9]{9}" />
+                    <div class="invalid-feedback">Ingresa 9 digitos, sin espacios.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="asunto" class="form-label fw-semibold small">Asunto *</label>
+                    <select class="form-select rounded-3" id="asunto" name="asunto" required>
+                      <option value="">Selecciona una opcion</option>
+                      <option value="disponibilidad">Consultar disponibilidad</option>
+                      <option value="tallas">Ayuda con tallas</option>
+                      <option value="envio">Estado de mi envio</option>
+                      <option value="cambio">Cambio o devolucion</option>
+                      <option value="otro">Otro</option>
+                    </select>
+                    <div class="invalid-feedback">Elige un asunto.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="mensaje" class="form-label fw-semibold small">Mensaje *</label>
+                    <textarea class="form-control rounded-3" id="mensaje" name="mensaje" rows="5"
+                              placeholder="Cuentanos que modelo y talla buscas" required minlength="10"></textarea>
+                    <div class="invalid-feedback">Escribe tu mensaje (minimo 10 caracteres).</div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="acepto" name="acepto" required />
+                      <label class="form-check-label small text-secondary" for="acepto">
+                        Acepto que se usen mis datos para responder mi consulta.
+                      </label>
+                      <div class="invalid-feedback">Debes aceptar para continuar.</div>
+                    </div>
+                  </div>
+
+                  <!-- Barra de progreso del envio (se muestra con jQuery) -->
+                  <div class="col-12">
+                    <div class="progress d-none" style="height: 20px;">
+                      <div id="barraEnvio" class="progress-bar progress-bar-striped progress-bar-animated bg-naranja"
+                           role="progressbar" style="width: 0%;" aria-valuemin="0" aria-valuemax="100">0%</div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-naranja btn-lg rounded-pill px-5 w-100 w-md-auto">
+                      Enviar mensaje <i class="bi bi-send-fill ms-1"></i>
+                    </button>
+                  </div>
+
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Datos de contacto -->
+          <aside class="col-lg-5" data-aos="fade-left">
+
+            <div class="card tz-card p-4 mb-4">
+              <h3 class="h6 fw-bold mb-3"><i class="bi bi-info-circle-fill text-naranja me-2"></i>Datos de contacto</h3>
+              <ul class="list-unstyled small mb-0">
+                <li class="d-flex mb-3">
+                  <i class="bi bi-geo-alt-fill text-naranja me-3 fs-5"></i>
+                  <span>Av. Larco 123, Miraflores<br />Lima, Peru</span>
+                </li>
+                <li class="d-flex mb-3">
+                  <i class="bi bi-telephone-fill text-naranja me-3 fs-5"></i>
+                  <span>+51 999 999 999</span>
+                </li>
+                <li class="d-flex mb-3">
+                  <i class="bi bi-envelope-fill text-naranja me-3 fs-5"></i>
+                  <span>contacto@tutiendazapatillas20.pe</span>
+                </li>
+                <li class="d-flex">
+                  <i class="bi bi-whatsapp text-naranja me-3 fs-5"></i>
+                  <span>WhatsApp: +51 999 999 999</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Tabla de horarios -->
+            <div class="card tz-card p-4">
+              <h3 class="h6 fw-bold mb-3"><i class="bi bi-clock-fill text-naranja me-2"></i>Horario de atencion</h3>
+              <div class="table-responsive">
+                <table class="table table-sm align-middle mb-0 tz-tabla">
+                  <thead>
+                    <tr>
+                      <th scope="col">Dia</th>
+                      <th scope="col">Tienda</th>
+                      <th scope="col">Delivery</th>
+                    </tr>
+                  </thead>
+                  <tbody class="small">
+                    <tr>
+                      <td>Lunes a viernes</td>
+                      <td>10:00 - 20:00</td>
+                      <td>Todo el dia</td>
+                    </tr>
+                    <tr>
+                      <td>Sabados</td>
+                      <td>10:00 - 18:00</td>
+                      <td>Hasta 16:00</td>
+                    </tr>
+                    <tr>
+                      <td>Domingos</td>
+                      <td><span class="badge text-bg-secondary">Cerrado</span></td>
+                      <td><span class="badge text-bg-secondary">Cerrado</span></td>
+                    </tr>
+                    <tr>
+                      <td>Feriados</td>
+                      <td>11:00 - 16:00</td>
+                      <td>Solo pedidos previos</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= UBICACION / GOOGLE MAPS ================= -->
+    <section id="ubicacion" class="py-5 bg-gris">
+      <div class="container">
+
+        <div class="text-center mb-4" data-aos="fade-up">
+          <h2 class="fw-bold">Donde estamos</h2>
+          <p class="text-secondary mb-0">Av. Larco 123, Miraflores - Lima, Peru</p>
+        </div>
+
+        <div class="ratio ratio-21x9 rounded-4 shadow overflow-hidden" data-aos="zoom-in">
+          <iframe
+            src="https://maps.google.com/maps?q=Av.%20Larco%20123,%20Miraflores,%20Lima,%20Peru&z=16&output=embed"
+            title="Ubicacion de TuTiendaZapatillas20 en Miraflores"
+            style="border:0;"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= TOAST DE CONFIRMACION ================= -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="toastExito" class="toast" role="alert">
+      <div class="toast-header">
+        <i class="bi bi-check-circle-fill text-success me-2"></i>
+        <strong class="me-auto">Mensaje enviado</strong>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+      <div class="toast-body">
+        Gracias por escribirnos. Te responderemos dentro de las proximas 2 horas habiles.
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="tz-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 text-white fw-bold mb-3">
+            <span class="tz-logo">TZ</span> TuTiendaZapatillas20
+          </div>
+          <p class="small">Zapatillas originales de las mejores marcas del mundo, al mejor precio y con envio a todo Lima.</p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#" class="tz-red-social" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="tz-red-social" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="tz-red-social" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="#" class="tz-red-social" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="text-white h6 fw-bold mb-3">Navegacion</h4>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="../index.html">Inicio</a></li>
+            <li class="mb-2"><a href="nosotros.html">Nosotros</a></li>
+            <li class="mb-2"><a href="productos.html">Productos</a></li>
+            <li class="mb-2"><a href="galeria.html">Galeria</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h4 class="text-white h6 fw-bold mb-3">Marcas</h4>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="productos.html">Nike</a></li>
+            <li class="mb-2"><a href="productos.html">Adidas</a></li>
+            <li class="mb-2"><a href="productos.html">Converse</a></li>
+            <li class="mb-2"><a href="productos.html">Puma</a></li>
+            <li><a href="productos.html">New Balance</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="text-white h6 fw-bold mb-3">Contacto</h4>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><i class="bi bi-envelope-fill me-2"></i>contacto@tutiendazapatillas20.pe</li>
+            <li class="mb-2"><i class="bi bi-telephone-fill me-2"></i>+51 999 999 999</li>
+            <li><i class="bi bi-geo-alt-fill me-2"></i>Av. Larco 123, Miraflores, Lima</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="border-secondary my-4" />
+
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small text-center">
+        <p class="mb-0">&copy; 2026 TuTiendaZapatillas20. Todos los derechos reservados.</p>
+        <p class="mb-0">David Damazo | Tarea Final | ISIL 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="btnSubir" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
